@@ -4,7 +4,7 @@
 
 Sous-titres dynamiques est une appli de bureau gratuite pour **Windows** et **Linux** : tu importes ta vidéo, ta voix est transcrite mot par mot, et l'appli ajoute des sous-titres animés, coupe les « euh » et les blancs, ajoute des bruitages, remplace ton fond… puis exporte une vidéo prête pour **TikTok, YouTube Shorts et Instagram Reels**.
 
-> Créé par **Riri** — TikTok [@s4l_riri](https://www.tiktok.com/@s4l_riri) · YouTube [@Riri](https://www.youtube.com/@Riri)
+> Créé par **Riri** — TikTok [@s4l_riri](https://www.tiktok.com/@s4l_riri) · YouTube [@Riri](https://www.youtube.com/@S4Lriri)
 
 ![Écran Texte](docs/screenshots/2-texte.png)
 
